@@ -57,7 +57,8 @@ class _MyAppState extends State<MyApp> {
     QuerySnapshot snap = await users.where('name', isEqualTo: name).get();
 
     for(var doc in snap.docs){
-      print(doc.id);
+      fs.collection("users").doc(doc.id).delete();
+      _name.clear();
     }
 
   }
