@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:firebase_core/firebase_core.dart';
-import '../firebase_options.dart';
+import 'package:newproject/Day6/3.Payment.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 
 class productview extends StatefulWidget {
@@ -58,6 +57,9 @@ class _productviewState extends State<productview> {
               SizedBox(height: 30,),
               Text("내용 : ${info["info"]}"),
               SizedBox(height: 30,),
+              ElevatedButton(onPressed: (){
+                Navigator.push(context, MaterialPageRoute(builder: (_)=>Payment(price: int.tryParse(info["price"].toString()) ,pName:info["pName"])));
+              }, child: Text("구매하기"))
             ],
           ),
         )

@@ -47,12 +47,24 @@ dev_dependencies:
   flutter_lints: ^6.0.0
   firebase_core:
   cloud_firestore:
+  google_maps_flutter:
+  google_maps_flutter_web:
+  flutter_map:
+  latlong2:
+  geolocator:
+  url_launcher:
+  portone_flutter:
+  flutter_dotenv:
+  circular_menu:
+  firebase_auth:
+  google_sign_in:
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
 
 # The following section is specific to Flutter packages.
 flutter:
-
+  assets:
+    - .env
   # The following line ensures that the Material Icons font is
   # included with your application, so that you can use the icons in
   # the material Icons class.
